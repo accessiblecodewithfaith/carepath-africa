@@ -1,0 +1,22 @@
+[
+  { "lga": "Agege", "lat": 6.6152, "lng": 3.3263 },
+  { "lga": "Ajeromi-Ifelodun", "lat": 6.4478, "lng": 3.3329 },
+  { "lga": "Alimosho", "lat": 6.545, "lng": 3.266 },
+  { "lga": "Amuwo-Odofin", "lat": 6.456, "lng": 3.282 },
+  { "lga": "Apapa", "lat": 6.448, "lng": 3.359 },
+  { "lga": "Badagry", "lat": 6.4315, "lng": 2.887 },
+  { "lga": "Epe", "lat": 6.5842, "lng": 3.983 },
+  { "lga": "Eti-Osa", "lat": 6.435, "lng": 3.535 },
+  { "lga": "Ibeju-Lekki", "lat": 6.453, "lng": 3.8 },
+  { "lga": "Ifako-Ijaiye", "lat": 6.642, "lng": 3.321 },
+  { "lga": "Ikeja", "lat": 6.6018, "lng": 3.3515 },
+  { "lga": "Ikorodu", "lat": 6.6194, "lng": 3.51 },
+  { "lga": "Kosofe", "lat": 6.575, "lng": 3.395 },
+  { "lga": "Lagos Island", "lat": 6.455, "lng": 3.396 },
+  { "lga": "Lagos Mainland", "lat": 6.49, "lng": 3.38 },
+  { "lga": "Mushin", "lat": 6.528, "lng": 3.349 },
+  { "lga": "Ojo", "lat": 6.462, "lng": 3.183 },
+  { "lga": "Oshodi-Isolo", "lat": 6.55, "lng": 3.32 },
+  { "lga": "Shomolu", "lat": 6.54, "lng": 3.38 },
+  { "lga": "Surulere", "lat": 6.499, "lng": 3.354 }
+]
