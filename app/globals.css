@@ -3,6 +3,45 @@
 @tailwind utilities;
 
 body {
-  background-color: #f8fafc;
-  color: #0f172a;
+  background-color: #faf6ee;
+  color: #1a1a1a;
+}
+
+:focus-visible {
+  outline: 2px solid #d98e04;
+  outline-offset: 2px;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp 0.35s ease-out both;
+}
+
+.paper-lines {
+  background-color: #faf6ee;
+  background-image: repeating-linear-gradient(
+    to bottom,
+    transparent,
+    transparent 27px,
+    rgba(26, 26, 26, 0.08) 27px,
+    rgba(26, 26, 26, 0.08) 28px
+  );
+  background-attachment: local;
+  line-height: 28px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-fade-in-up {
+    animation: none;
+  }
 }

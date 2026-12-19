@@ -10,6 +10,7 @@
     "prepare:facilities": "tsx scripts/prepare-facilities.ts"
   },
   "dependencies": {
+    "lucide-react": "^1.94.0",
     "next": "^14.2.15",
     "openai": "^4.67.3",
     "papaparse": "^5.4.1",
